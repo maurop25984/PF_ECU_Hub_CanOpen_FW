@@ -152,7 +152,6 @@ git clone --recurse-submodules https://github.com/LeafAgrotronic/FW_ECU_Hub_CANO
 
 - GitHub: [@maurop25984](https://github.com/maurop25984)
 - Email: [maurofpivetta@gmail.com](mailto:maurofpivetta@gmail.com)
-- **GitHub:** [maurop25984](https://github.com/maurop25984)
 
 ## Licencia
 
