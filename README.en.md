@@ -141,21 +141,15 @@ configuration and flash the `.hex` over **J-Link (SWD)**.
 - **Platform:** Leaf Agrotronic seeder controller family.
 - Tagged releases with ongoing work on motor control, alarms and multi-product compatibility.
 
-## About Leaf Agrotronic
-
-[Leaf Agrotronic](https://github.com/LeafAgrotronic) builds precision-agriculture technology:
-seeder controllers, variable-rate dosing and machine electronics. This firmware is part of its
-embedded control platform.
 
 ## Contact
 
 Looking to bring embedded firmware, CANopen/CAN and motor-control expertise to your team?
 Let's talk!
 
-- **Email:** [your email]
-- **LinkedIn:** [your LinkedIn]
-- **GitHub:** [your GitHub]
-- **Freelance / availability:** [your brand or link]
+- GitHub: [@maurop25984](https://github.com/maurop25984)
+- Email: [maurofpivetta@gmail.com](mailto:maurofpivetta@gmail.com)
+- **GitHub:** [maurop25984](https://github.com/maurop25984)
 
 ## License
 
