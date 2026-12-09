@@ -154,10 +154,11 @@ es parte de su plataforma de control embebido.
 ¿Buscás incorporar experiencia en firmware embebido, CANopen/CAN y control de motores?
 ¡Hablemos!
 
-- **Email:** [tu email]
-- **LinkedIn:** [tu LinkedIn]
-- **GitHub:** [tu GitHub]
-- **Freelance / disponibilidad:** [tu marca o link]
+**Mauro Pivetta** — Desarrollador de software embebido
+
+- GitHub: [@maurop25984](https://github.com/maurop25984)
+- Email: [maurofpivetta@gmail.com](mailto:maurofpivetta@gmail.com)
+- **GitHub:** [maurop25984](https://github.com/maurop25984)
 
 ## Licencia
 
