@@ -143,12 +143,6 @@ git clone --recurse-submodules https://github.com/LeafAgrotronic/FW_ECU_Hub_CANO
 - Historial con releases etiquetadas y trabajo continuo sobre control de motores, alarmas y
   compatibilidad multi-producto.
 
-## Sobre Leaf Agrotronic
-
-[Leaf Agrotronic](https://github.com/LeafAgrotronic) desarrolla tecnología de agricultura de
-precisión: controladores de siembra, dosificación variable y electrónica de máquina. Este firmware
-es parte de su plataforma de control embebido.
-
 ## Contacto
 
 ¿Buscás incorporar experiencia en firmware embebido, CANopen/CAN y control de motores?
